@@ -1,2 +1,2 @@
-[[Localization]]
-[[API reference]]
+1. [[Localization]]
+1. [[API reference]]
