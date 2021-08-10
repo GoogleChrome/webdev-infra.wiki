@@ -1,0 +1,1 @@
+How web.dev/patterns will work
