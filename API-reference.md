@@ -1,1 +1,0 @@
-How we generate API reference for Chrome Extensions and Workbox on developer.chrome.com.
